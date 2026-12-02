@@ -37,7 +37,8 @@ export default function Footer() {
               <TelLink kind="primary" className="flex items-center gap-2 hover:text-brand-400"><Phone className="h-4 w-4 text-brand-400"/>+91 <PhoneText kind="primary"/></TelLink>
               <SecondaryPhone />
               <a href="mailto:service@roserviceinpatna.in" className="flex items-center gap-2 hover:text-brand-400"><Mail className="h-4 w-4 text-brand-400"/>service@roserviceinpatna.in</a>
-              <div className="flex items-start gap-2"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-400"/><span>Serving entire Patna, Bihar</span></div>
+              <div className="flex items-start gap-2 leading-relaxed"><MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-400"/><span>Medanta Hospital Road, Above Raymond Showroom,<br/>Beside Aditya Vision, RBI Flats Colony,<br/>Kankarbagh, Lohia Nagar, Patna, Bihar 800020</span></div>
+              <div className="flex items-center gap-2 text-green-400"><span className="inline-block h-2 w-2 rounded-full bg-green-500 animate-pulse"/> Open 24×7 · 365 Days</div>
             </div>
             <div className="mt-5 flex gap-3">
               {[Facebook, Instagram, Youtube].map((Icon, i) => (

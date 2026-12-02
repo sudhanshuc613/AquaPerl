@@ -19,8 +19,9 @@ import { MapPin, Navigation, Clock, Phone, MessageCircle, CheckCircle2, Shield }
 import { PATNA_AREAS, waLink } from '@/lib/utils';
 import { PhoneText, TelLink, WaLink } from './PhoneLink';
 
-// Patna center (Gandhi Maidan)
-const PATNA_CENTER = { lat: 25.5941, lng: 85.1376 };
+// Patna city center (Gandhi Maidan for map view, service hub in Kankarbagh)
+const PATNA_CENTER = { lat: 25.600, lng: 85.150 };
+const OFFICE_LOCATION = { lat: 25.5985, lng: 85.1620 };
 
 // Patna city boundary polygon (lat, lng) — approximate trace of PMC limit + Ganges bank
 // North edge = Ganges river, south = Patna bypass / Phulwari line, W=Danapur, E=Deedarganj

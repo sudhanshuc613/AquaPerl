@@ -82,9 +82,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <meta name="theme-color" content="#06b6d4" />
         <meta name="google-site-verification" content="IgBBlqTT4T6ht8lnWBGyEgg0UzIOcSltbScUbFWMOC4" />
         <meta name="geo.region" content="IN-BR" />
-        <meta name="geo.placename" content="Patna" />
-        <meta name="geo.position" content="25.5941;85.1376" />
-        <meta name="ICBM" content="25.5941, 85.1376" />
+        <meta name="geo.placename" content="Kankarbagh, Patna" />
+        <meta name="geo.position" content="25.5985;85.1620" />
+        <meta name="ICBM" content="25.5985, 85.1620" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

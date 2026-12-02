@@ -70,23 +70,23 @@ export default async function HeroSection() {
 
             <div>
               <h1 className={`text-[32px] md:text-5xl lg:text-[56px] font-extrabold leading-[1.1] tracking-tight ${banner?'text-white':'text-navy-950'}`}>
-                {headline || (<>Best RO Service<br/><span className={banner?'text-cyan-300':'bg-gradient-to-r from-brand-500 via-cyan-500 to-blue-600 bg-clip-text text-transparent'}>in Patna</span></>)}
+                {headline || (<>Best RO Service in Patna<br/><span className={banner?'text-yellow-300':'text-cta-orange'}>☎ {primaryPhone}</span></>)}
               </h1>
 
               {!headline && (
-                <h2 className={`mt-2 text-xl md:text-3xl lg:text-4xl font-extrabold leading-tight ${banner?'text-white':'text-navy-900'}`}>
-                  <span className={banner?'text-cyan-300':'bg-gradient-to-r from-brand-500 via-cyan-500 to-blue-600 bg-clip-text text-transparent'}>Patna's Leading</span>{' '}
-                  Water Purifier Sale & Service
+                <h2 className={`mt-2 text-lg md:text-2xl lg:text-3xl font-bold leading-tight ${banner?'text-white':'text-navy-900'}`}>
+                  Patna's <span className={banner?'text-cyan-300':'text-brand-600'}>Trusted</span> Water Purifier Repair & Installation
+                  <span className={`ml-2 inline-block rounded-md ${banner?'bg-green-500/30 text-green-200':'bg-green-50 text-green-700 px-2 py-0.5 text-sm font-bold'}`}>Open 24×7</span>
                 </h2>
               )}
             </div>
 
             <p className={`max-w-2xl text-base md:text-lg leading-relaxed ${banner?'text-white/90':'text-gray-600'}`}>
               {subtext || (
-                <>24×7 expert RO water purifier service at your doorstep in Patna. Certified technicians
+                <>Expert RO water purifier repair & service at your doorstep in Patna. Certified technicians
                 reach you in <strong className={banner?'text-yellow-300':'text-brand-600'}>2 hours</strong>. Genuine spare parts,
                 <strong className={banner?'text-orange-300':'text-orange-600'}> transparent pricing, ₹{visitCharge} fixed visit charge</strong>,
-                and complete 30-day service warranty. 18+ brands supported.</>
+                and 30-day service warranty. Kent, Aquaguard, Livpure, Pureit, AO Smith — sab brands ki service.</>
               )}
             </p>
 
